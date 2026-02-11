@@ -1,0 +1,6 @@
+<div class="grid sm:grid-cols-2 gap-6">
+  <app-tarjeta-tarea
+    *ngFor="let t of (tareas$ | async)"
+    [tarea]="t"
+  ></app-tarjeta-tarea>
+</div>
