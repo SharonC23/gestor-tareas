@@ -1,0 +1,44 @@
+<form
+  [formGroup]="form"
+  (ngSubmit)="crear()"
+  class="bg-white rounded-2xl shadow-lg p-6 space-y-5"
+>
+  <h2 class="text-xl font-semibold text-gray-800">Nueva tarea</h2>
+
+  <div>
+    <label class="text-sm text-gray-500">Título</label>
+    <input
+      formControlName="titulo"
+      placeholder="Ej: Estudiar Angular"
+      class="mt-1 w-full px-4 py-2 rounded-xl border focus:outline-none focus:ring-2 focus:ring-indigo-400"
+    />
+  </div>
+
+  <div>
+    <label class="text-sm text-gray-500">Descripción</label>
+    <textarea
+      formControlName="descripcion"
+      placeholder="Describe la tarea"
+      class="mt-1 w-full px-4 py-2 rounded-xl border focus:outline-none focus:ring-2 focus:ring-indigo-400"
+    ></textarea>
+  </div>
+
+  <div>
+    <label class="text-sm text-gray-500">Estado</label>
+    <select
+      formControlName="estado"
+      class="mt-1 w-full px-4 py-2 rounded-xl border"
+    >
+      <option>Pendiente</option>
+      <option>En progreso</option>
+      <option>Completado</option>
+    </select>
+  </div>
+
+  <button
+    type="submit"
+    class="w-full py-3 rounded-xl bg-gradient-to-r from-indigo-500 to-purple-500 text-white font-medium hover:opacity-90 transition"
+  >
+    Crear tarea
+  </button>
+</form>
